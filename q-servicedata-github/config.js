@@ -8,6 +8,6 @@ self.Q_CONFIG = {
     projectId: 'q-service-23f3f',
     storageBucket: 'q-service-23f3f.firebasestorage.app',
     messagingSenderId: '917150247091',
-    appId: 'PASTE_HERE'
+    appId: '1:917150247091:web:9851b717abe3e75bb668c6'
   }
 };
